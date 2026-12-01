@@ -1,7 +1,9 @@
 <div align="center">
   <img src="./assets/banner.svg" alt="Cozdig Anti-Magic Banner" width="100%" />
 </div>
+
 <br/>
+
 <div align="center">
   <h1>Трихалкин Артемий · Cozdig</h1>
   <p>
@@ -16,7 +18,9 @@
     </a>
   </p>
 </div>
+
 ---
+
 <div align="center">
   <h3>Стек технологий</h3>
   <p>
@@ -28,12 +32,20 @@
     <code>PostgreSQL</code> · <code>SQLite</code> · <code>Redis</code> · <code>Docker / Compose</code> · <code>GitHub Actions</code> · <code>uv / Poetry</code>
   </p>
 </div>
+
 ---
+
 ### Избранные проекты
+
 | Проект | Описание | Стек |
 | :--- | :--- | :--- |
 | **[CheckStock](https://github.com/cozdig/CheckStock)** | Асинхронный сервис учёта складских остатков и перемещений с idempotency keys и аудит-логом | `FastAPI` `SQLAlchemy` `Pytest` |
 | **[LimeTV](https://github.com/cozdig/LimeTV)** | Сервис генерации push-уведомлений по расписанию с воркерами и мониторингом | `DRF` `Celery` `Redis` `Flower` `Docker` |
 | **[auto_post_bot](https://github.com/cozdig/auto_post_bot)** | Асинхронный бот для отложенной публикации контента из Google Sheets в топики Telegram-супергрупп | `aiogram 3` `Google Sheets API` `APScheduler` |
 | **[EfMobileTestWork](https://github.com/cozdig/EfMobileTestWork)** | Бэкенд с кастомной аутентификацией по email, JWT и RBAC-правами доступа в БД | `Django` `DRF` `JWT` `PostgreSQL` |
+
 ---
+
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=cozdig&theme=tokyonight&show_icons=true&hide_border=true&count_private=true&locale=ru" alt="GitHub Stats" />
+</div>
