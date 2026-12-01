@@ -16,7 +16,7 @@
     <a href="https://t.me/vgtfr">
       <img src="https://img.shields.io/badge/Telegram-@vgtfr-7c3aed?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
     </a>
-    <a href="[https://github.com/cozdig/Portfolio](https://cozdig.github.io/Portfolio/)">
+    <a href="https://cozdig.github.io/Portfolio/">
       <img src="https://img.shields.io/badge/Portfolio-GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white" alt="Portfolio" />
     </a>
   </p>
