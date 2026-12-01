@@ -1,3 +1,6 @@
+<div align="center">
+  <img src="./assets/banner.svg" alt="Cozdig Banner" width="100%" />
+</div>
 ### Привет, я Трихалкин Артемий
 
 **Python Backend / Web Developer** — проектирую и разрабатываю веб-сервисы, REST API, фоновые воркеры и Telegram-ботов.
