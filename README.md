@@ -45,7 +45,8 @@
 | **[CheckStock](https://github.com/cozdig/CheckStock)** | Асинхронный сервис учёта складских остатков и перемещений с idempotency keys и аудит-логом | `FastAPI` `SQLAlchemy` `Pytest` |
 | **[LimeTV](https://github.com/cozdig/LimeTV)** | Сервис генерации push-уведомлений по расписанию с воркерами и мониторингом | `DRF` `Celery` `Redis` `Flower` `Docker` |
 | **[auto_post_bot](https://github.com/cozdig/auto_post_bot)** | Асинхронный бот для отложенной публикации контента из Google Sheets в топики Telegram-супергрупп | `aiogram 3` `Google Sheets API` `APScheduler` |
-| **[EfMobileTestWork](https://github.com/cozdig/EfMobileTestWork)** | Бэкенд с кастомной аутентификацией по email, JWT и RBAC-правами доступа в БД | `Django` `DRF` `JWT` `PostgreSQL` |
+| **[YamiHUD](https://github.com/cozdig/YamiHUD)** | 
+Игровой оверлей с плеером и нейронкой под рукой| `FMPEG` `Python` |
 
 ---
 
